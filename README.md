@@ -5,8 +5,8 @@
 
 [فارسی](#فارسی) · [English](#english)
 
-![Manaray dark](docs/screenshots/01-dark-servers.png)
-![Manaray light](docs/screenshots/08-light-servers.png)
+![Manaray dark]()
+![Manaray light]()
 
 ---
 
