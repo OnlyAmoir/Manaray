@@ -6,8 +6,8 @@
 [فارسی](#فارسی) · [English](#english)
 
 <p align="center">
-  <img src="docs/screenshots/01-dark-servers.png" alt="Manaray dark" width="45%"/>
-  <img src="docs/screenshots/08-light-servers.png" alt="Manaray light" width="45%"/>
+  <img src="01-dark-servers.png" alt="Manaray dark" width="45%"/>
+  <img src="08-light-servers.png" alt="Manaray light" width="45%"/>
 </p>
 
 ---
