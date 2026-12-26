@@ -5,10 +5,8 @@
 
 [فارسی](#فارسی) · [English](#english)
 
-<p align="center">
-  <img src="01-dark-servers.png" alt="Manaray dark" width="45%"/>
-  <img src="08-light-servers.png" alt="Manaray light" width="45%"/>
-</p>
+![Manaray dark](docs/screenshots/01-dark-servers.png)
+![Manaray light](docs/screenshots/08-light-servers.png)
 
 ---
 
